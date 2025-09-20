@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PaperSprint | Instant Print & Delivery</title>
+  <script src="https://kit.fontawesome.com/a2e0c6a01b.js" crossorigin="anonymous"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header><h1>PaperSprint – Instant Print & Delivery</h1></header>
+  <main>
+    <section>
+      <input type="file" id="docUpload" accept=".pdf,.docx,.ppt,.txt"/>
+      <select id="printType"><option value="bw">Black & White</option><option value="color">Color</option></select>
+      <select id="sideType"><option value="single">Single-Sided</option><option value="double">Double-Sided</option></select>
+      <select id="binding"><option value="none">None</option><option value="staple">Stapled</option><option value="spiral">Spiral</option></select>
+      <textarea id="notes" placeholder="Additional notes..."></textarea>
+      <button onclick="uploadAndOrder()">Place Order</button>
+      <div id="statusBox"></div>
+    </section>
+  </main>
+</body>
+</html>
